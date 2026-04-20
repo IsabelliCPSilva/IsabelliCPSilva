@@ -1,8 +1,7 @@
 # ¡Hola, soy Isabelli! 👋
 
 **Analista de Datos · Business Intelligence · Gestión de Proyectos**  
-📍 Curitiba, Brasil → Madrid, España (próximamente)
-
+📍 Curitiba, Brasil
 ---
 
 ## Sobre mí
