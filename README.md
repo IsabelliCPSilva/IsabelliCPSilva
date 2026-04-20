@@ -32,7 +32,7 @@ Proceso de conciliación financiera mensual construido desde cero para cruzar m�
 
 ---
 
-### 🧠 [Isabelli Finance — Business OS para PYMEs](./isabelli-finance-business-os)
+### 🧠 [Business OS para PYMEs](./isabelli-finance-business-os)
 Co-fundadora y estratega de producto de una plataforma de Business Intelligence que centraliza KPIs de pequeñas y medianas empresas, automatiza la conciliación financiera entre sistemas heterogéneos y detecta inconsistencias mediante IA.
 
 `Python` `React.js` `Power BI` `SQL` `Claude API` `Análisis de negocio`
